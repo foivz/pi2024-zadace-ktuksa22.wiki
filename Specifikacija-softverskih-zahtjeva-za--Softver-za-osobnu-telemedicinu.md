@@ -171,3 +171,28 @@ Način provjere|Provjera prikaza svih dohvaćenih podataka o korisniku na jednoj
 Prioritet[1-5]|1
 Izvor/porijeklo|Korisnik aplikacije
 
+### 3.1. Dinamika realizacije zahtjeva (engl. Apportioning of requirements)
+U inicijalnoj verziji softvera planira se realizacija svih funkcionalnih zahtjeva koji su identificirani u ovom dokumentu.
+
+## 4. NEFUNKCIONALNI ZAHTJEVI
+
+### 4.1.	 Izgled softvera
+**NFZ-1** - Korisničko sučelje aplikacije treba biti u skladu s modernim dizajnerskim trendovima, koristeći minimalistički i intuitivan dizajn radi olakšanja navigacije i korisničkog iskustva.
+
+### 4.2.	Upotrebljivost softvera
+**NFZ-2** - Sustav treba omogućiti prilagodbu veličine fontova, kontrasta i drugih vizualnih elemenata kako bi se osigurala lakoća korištenja za osobe s poteškoćama vida ili drugim posebnim potrebama.
+
+### 4.3.	Performanse softvera
+**NFZ-3** - Softver treba imati minimalno vrijeme odziva od 2 sekunde za sve korisničke interakcije radi osiguranja brzog i učinkovitog korisničkog iskustva.
+
+### 4.4.	Izvođenje softvera i okruženje
+**NFZ-4** - Softver treba biti kompatibilan s operacijskim sustavima Windows, MacOS i Linux, osiguravajući njegovu izvedbu i funkcionalnost na svim glavnim platformama, uključujući i mobilne operacijske sustave poput iOS-a i Androida.
+
+### 4.5.	Sigurnost i privatnost
+**NFZ-5** - Sustav treba implementirati enkripciju podataka prilikom prijenosa i pohrane kako bi se osigurala zaštita privatnosti korisnika te usklađenost s relevantnim sigurnosnim propisima poput GDPR-a.
+
+### 4.6.	Ostalo
+Nema identificiranih dodatnih nefunkcionalnih zahtjeva.
+
+## 5. SKICE ZASLONA
+
