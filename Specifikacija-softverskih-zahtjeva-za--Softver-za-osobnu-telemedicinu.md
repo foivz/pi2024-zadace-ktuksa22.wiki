@@ -157,16 +157,17 @@ Izvor/porijeklo|Korisnik aplikacije
 
 Identifikator|FZ-10
 -|-
-Zahtjev|Tekst
-Obrazloženje|Tekst
-Način provjere|Tekst
-Prioritet[1-5]|Tekst
-Izvor/porijeklo|Tekst
+Zahtjev|Sustav će omogućiti prikaz statističkih podataka o korištenju aplikacije, uključujući broj zakazanih konzultacija, prosječno trajanje konzultacija, popularnost usluga i sl.
+Obrazloženje|Pruža korisnicima uvid u statističke podatke o korištenju aplikacije radi praćenja njezine efikasnosti i popularnosti.
+Način provjere|Provjera mogućnosti prikaza statističkih podataka o korištenju aplikacije.
+Prioritet[1-5]|3
+Izvor/porijeklo|Korisnik aplikacije
 
-Identifikator|FZ-10
+Identifikator|FZ-11
 -|-
-Zahtjev|Tekst
-Obrazloženje|Tekst
-Način provjere|Tekst
-Prioritet[1-5]|Tekst
-Izvor/porijeklo|Tekst
+Zahtjev|Sustav će omogućiti prikaz svih dohvaćenih podataka o korisniku na jednoj korisničkoj sučelju, uključujući osobne podatke, medicinske povijesti, rezultate prethodnih konzultacija i laboratorijskih pretraga.
+Obrazloženje|Pruža korisnicima sveobuhvatan pregled svih relevantnih podataka o njihovom zdravstvenom stanju na jednom mjestu radi lakšeg praćenja i upravljanja.
+Način provjere|Provjera prikaza svih dohvaćenih podataka o korisniku na jednoj korisničkoj sučelju.
+Prioritet[1-5]|1
+Izvor/porijeklo|Korisnik aplikacije
+
