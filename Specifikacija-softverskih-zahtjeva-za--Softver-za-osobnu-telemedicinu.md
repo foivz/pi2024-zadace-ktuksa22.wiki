@@ -82,3 +82,91 @@ Postoji nekoliko pretpostavki i ovisnosti koje mogu utjecati na zahtjeve softver
 ### 2.6. Ostalo
 Nema potrebe za elaboracijom dodatnih aspekata.
 
+## 3. FUNKCIONALNI ZAHTJEVI
+Identifikator|FZ-1
+-|-
+Zahtjev|Sustav će omogućiti korisničku autentikaciju i autorizaciju putem registracije i prijave korisnika.
+Obrazloženje|Korisnička autentikacije je ključna funkcija kako bi se osigurala sigurnost pristupa aplikaciji i zaštitili medicinski podaci korisnika.
+Način provjere|Provjeriti mogućnost registracije i prijave korisnika putem korisničkog imena i lozinke.
+Prioritet[1-5]|1
+Izvor/porijeklo|Korisnik aplikacije
+
+Identifikator|FZ-2
+-|-
+Zahtjev|Sustav će omogućiti korisnicima zakazivanje konzultacija s liječnicima opće prakse.
+Obrazloženje|Ova funkcionalnost omogućuje korisnicima pristup zdravstvenoj skrbi putem aplikacije.
+Način provjere|Provjeriti mogućnost odabira vremena i datuma konzultacije te potvrdu rezervacije.
+Prioritet[1-5]|1
+Izvor/porijeklo|Korisnik aplikacije
+
+Identifikator|FZ-3
+-|-
+Zahtjev|Sustav će omogućiti video konzultacije između korisnika i liječnika.
+Obrazloženje|Video konzultacije pružaju korisnicima mogućnost komunikacije s liječnicima iz udobnosti vlastitog doma.
+Način provjere|Provjeriti mogućnost uspostave sigurnog video poziva između korisnika i liječnika.
+Prioritet[1-5]|1
+Izvor/porijeklo|Korisnik aplikacije
+
+Identifikator|FZ-4
+-|-
+Zahtjev|Sustav će omogućiti korisnicima slanje poruka i postavljanje pitanja liječnicima putem aplikacije.
+Obrazloženje|Ova funkcionalnost omogućuje korisnicima komunikaciju s liječnicima u situacijama kada nisu potrebne video konzultacije.
+Način provjere|Provjeriti mogućnost slanja poruka između korisnika i liječnika te primanje odgovora.
+Prioritet[1-5]|2
+Izvor/porijeklo|Korisnik aplikacije
+
+Identifikator|FZ-5
+-|-
+Zahtjev|Sustav će omogućiti narudžbu mobilnog tima za vađenje krvi na željenu lokaciju korisnika.
+Obrazloženje|Ova funkcionalnost pruža dodatnu uslugu korisnicima koji zahtijevaju laboratorijske pretrage.
+Način provjere|Provjeriti mogućnost odabira lokacije i vremena za dolazak mobilnog tima te potvrdu narudžbe.
+Prioritet[1-5]|2
+Izvor/porijeklo|Korisnik aplikacije
+
+Identifikator|FZ-6
+-|-
+Zahtjev|Sustav će omogućiti administrativnim korisnicima praćenje korisnika, paketa usluga i financijskih transakcija.
+Obrazloženje|Ova funkcionalnost omogućuje administraciju sustava i praćenje financijskih aspekata aplikacije.
+Način provjere|Provjeriti mogućnost pristupa administrativnim sučeljima za praćenje korisnika, paketa usluga i financijskih transakcija.
+Prioritet[1-5]|1
+Izvor/porijeklo|Administrativni korisnik aplikacije
+
+Identifikator|FZ-7
+-|-
+Zahtjev|Sustav će omogućiti korisnicima odabir različitih paketa usluga putem mjesečne pretplate.
+Obrazloženje|Ova funkcionalnost omogućuje korisnicima fleksibilnost u odabiru usluga koje najbolje odgovaraju njihovim potrebama.
+Način provjere|Provjeriti mogućnost odabira pretplatničkih paketa s različitim opcijama usluga.
+Prioritet[1-5]|2
+Izvor/porijeklo|Korisnik aplikacije
+
+Identifikator|FZ-8
+-|-
+Zahtjev|Sustav će omogućiti sigurnu razmjenu medicinskih podataka i informacija između korisnika i liječnika.
+Obrazloženje|Osigurava sigurnost i privatnost medicinskih podataka tijekom komunikacije između korisnika i liječnika.
+Način provjere|Provjera uspješne sigurne razmjene medicinskih podataka putem aplikacije.
+Prioritet[1-5]|1
+Izvor/porijeklo|Korisnik aplikacije
+
+Identifikator|FZ-9
+-|-
+Zahtjev|Sustav će omogućiti generiranje detaljnih izvještaja o rezultatima laboratorijskih pretraga za svakog korisnika, uključujući rezultate, komentare liječnika i preporuke za daljnje postupanje.
+Obrazloženje|Pruža korisnicima detaljne informacije o rezultatima laboratorijskih pretraga kako bi im olakšao praćenje zdravstvenog stanja i pridržavanje uputa liječnika.
+Način provjere|Provjera mogućnosti generiranje detaljnih izvještaja o laboratorijskim pretragama za korisnike.
+Prioritet[1-5]|2
+Izvor/porijeklo|Korisnik aplikacije
+
+Identifikator|FZ-10
+-|-
+Zahtjev|Tekst
+Obrazloženje|Tekst
+Način provjere|Tekst
+Prioritet[1-5]|Tekst
+Izvor/porijeklo|Tekst
+
+Identifikator|FZ-10
+-|-
+Zahtjev|Tekst
+Obrazloženje|Tekst
+Način provjere|Tekst
+Prioritet[1-5]|Tekst
+Izvor/porijeklo|Tekst
