@@ -69,7 +69,7 @@ Glavne funkcije softverskog rješenja „MyDoc“ su:
 * Integracija sustava
 
 ### 2.3. Karakteristike korisnika
-Korisnici koji će koristiti softversko rješenje „MyDoc“ su pacijenti, liječnici opće prakse i mobilni timovi za vađenje krvi. Pacijenti su raznolika populacija s različitim zdravstvenim potreba i razinama računalne pismenosti, razlikuju se u potrebama za zdravstvenom skrbi, razina obrazovanja i učestalosti korištenja aplikacije. Liječnici su medicinski stručnjaci s različitim specijalizacijama i iskustvom u pružanju zdravstvene skrbi, razlikuju se u specijalizacijama, tehnološkoj pismenosti te u pristupu i korištenju funkcija aplikacije ovisno u njihovoj ulozi u liječenju pacijenta. Mobilni timovi su medicinsko osoblje koje pruža usluge vađenja krvi na zahtjev korisnika, razlikuju se u lokaciji, dostupnosti, tehničkoj opremljenosti i iskustvu u pružanju medicinskih usluga.
+Korisnici koji će koristiti softversko rješenje „MyDoc“ su pacijenti, liječnici opće prakse i osiguravajuća kuća. Pacijenti su raznolika populacija s različitim zdravstvenim potreba i razinama računalne pismenosti, razlikuju se u potrebama za zdravstvenom skrbi, razina obrazovanja i učestalosti korištenja aplikacije. Liječnici su medicinski stručnjaci s različitim specijalizacijama i iskustvom u pružanju zdravstvene skrbi, razlikuju se u specijalizacijama, tehnološkoj pismenosti te u pristupu i korištenju funkcija aplikacije ovisno u njihovoj ulozi u liječenju pacijenta. Osiguravajuća kuća je tvrtka koja će imati uvid u statističke izvještaje.
 
 
 ### 2.4. Ograničenja
@@ -86,90 +86,67 @@ Nema potrebe za elaboracijom dodatnih aspekata.
 Identifikator|FZ-1
 -|-
 Zahtjev|Sustav će omogućiti korisničku autentikaciju i autorizaciju putem registracije i prijave korisnika.
-Obrazloženje|Korisnička autentikacije je ključna funkcija kako bi se osigurala sigurnost pristupa aplikaciji i zaštitili medicinski podaci korisnika.
-Način provjere|Provjeriti mogućnost registracije i prijave korisnika putem korisničkog imena i lozinke.
+Obrazloženje|Potrebno je da se korisnik prijavi u sustav kako bi mogao koristiti aplikaciju
+Način provjere|Korisnik mora unijeti svoje podatke kako bi se mogao registrirati, a kasnije prijaviti sa korisničkim imenom i lozinkom kako bi sustav autorizirao korisnika.
 Prioritet[1-5]|1
 Izvor/porijeklo|Korisnik aplikacije
 
 Identifikator|FZ-2
 -|-
 Zahtjev|Sustav će omogućiti korisnicima zakazivanje konzultacija s liječnicima opće prakse.
-Obrazloženje|Ova funkcionalnost omogućuje korisnicima pristup zdravstvenoj skrbi putem aplikacije.
-Način provjere|Provjeriti mogućnost odabira vremena i datuma konzultacije te potvrdu rezervacije.
+Obrazloženje|Korisnik treba zakazati termin s liječnicima kada mu najviše odgovara i s liječnikom koji želi.
+Način provjere|Korisnik se prijavljuje u sustav sa svojim podacima za prijavu i odabire termin za konzultacije u željeno vrijeme.
 Prioritet[1-5]|1
 Izvor/porijeklo|Korisnik aplikacije
 
 Identifikator|FZ-3
 -|-
-Zahtjev|Sustav će omogućiti video konzultacije između korisnika i liječnika.
-Obrazloženje|Video konzultacije pružaju korisnicima mogućnost komunikacije s liječnicima iz udobnosti vlastitog doma.
-Način provjere|Provjeriti mogućnost uspostave sigurnog video poziva između korisnika i liječnika.
+Zahtjev|Sustav će omogućiti izradu nalaza o stanju korisnika.
+Obrazloženje|Liječnicima će se omogućiti izrada nalaza kako bi mogli pratiti preglede i tumačiti rezultate pretraga.
+Način provjere| Liječnik mora biti prijavljen u sustav, odabrati pacijenta i odabrati nalaz, sustav će generirati nalaz.
 Prioritet[1-5]|1
 Izvor/porijeklo|Korisnik aplikacije
 
 Identifikator|FZ-4
 -|-
-Zahtjev|Sustav će omogućiti korisnicima slanje poruka i postavljanje pitanja liječnicima putem aplikacije.
-Obrazloženje|Ova funkcionalnost omogućuje korisnicima komunikaciju s liječnicima u situacijama kada nisu potrebne video konzultacije.
-Način provjere|Provjeriti mogućnost slanja poruka između korisnika i liječnika te primanje odgovora.
+Zahtjev|Sustav će omogućiti studentima popust u iznosu od 10%.
+Obrazloženje|Korisnici koji su studenti će dobiti popust u iznosu od 10% na odabrani paket pretplate.
+Način provjere|Korisnik se prijavljuje u sustav i dostavlja preslike svoje studentske iskaznice, nakon toga administrator mora potvrditi ispravnost studentske iskaznice i na kraju odlučuje hoće li korisnik dobiti status studenta.
 Prioritet[1-5]|2
 Izvor/porijeklo|Korisnik aplikacije
 
 Identifikator|FZ-5
 -|-
 Zahtjev|Sustav će omogućiti narudžbu mobilnog tima za vađenje krvi na željenu lokaciju korisnika.
-Obrazloženje|Ova funkcionalnost pruža dodatnu uslugu korisnicima koji zahtijevaju laboratorijske pretrage.
-Način provjere|Provjeriti mogućnost odabira lokacije i vremena za dolazak mobilnog tima te potvrdu narudžbe.
+Obrazloženje|Korisnik ima mogućnost narudžbe vađenja krvi u odabranim gradovima, nakon narudžbe mobilni tim dolazi na lokaciju korisnika.
+Način provjere|Korisnik se prijavljuje u sustav, odabere grad u kojem je moguće odraditi mobilno vađenje krvi i napiše adresu. Sustav će obavijestiti mobilni tim.
 Prioritet[1-5]|2
 Izvor/porijeklo|Korisnik aplikacije
 
 Identifikator|FZ-6
 -|-
-Zahtjev|Sustav će omogućiti administrativnim korisnicima praćenje korisnika, paketa usluga i financijskih transakcija.
-Obrazloženje|Ova funkcionalnost omogućuje administraciju sustava i praćenje financijskih aspekata aplikacije.
-Način provjere|Provjeriti mogućnost pristupa administrativnim sučeljima za praćenje korisnika, paketa usluga i financijskih transakcija.
+Zahtjev|Sustav će omogućiti administratoru da ispiše sve korisnike s pripadajućim paketima pretplate.
+Obrazloženje| Uvid u sve korisnike s paketima pretplate i moguća naplata usluga koje nisu obuhvaćene u odabranom paketu usluge.
+Način provjere|Korisnik se prijavljuje u sustav kako administrator. Odabere sve korisnike s paketima pretplate. Sustav će ispisati sve korisnike s paketima koji se koriste i nakon toga ispisuje sve usluge koje su se koristile.
 Prioritet[1-5]|1
 Izvor/porijeklo|Administrativni korisnik aplikacije
 
 Identifikator|FZ-7
 -|-
 Zahtjev|Sustav će omogućiti korisnicima odabir različitih paketa usluga putem mjesečne pretplate.
-Obrazloženje|Ova funkcionalnost omogućuje korisnicima fleksibilnost u odabiru usluga koje najbolje odgovaraju njihovim potrebama.
-Način provjere|Provjeriti mogućnost odabira pretplatničkih paketa s različitim opcijama usluga.
+Obrazloženje|Korisnik može odabrati paket pretplate kako bi iskoristili usluge prilagođene njihovim potrebama.
+Način provjere|Korisnik se prijavluje u sustav te odabire paket koji mu odgovara. Sustav potvrđuje paket usluga.
 Prioritet[1-5]|2
 Izvor/porijeklo|Korisnik aplikacije
 
 Identifikator|FZ-8
 -|-
-Zahtjev|Sustav će omogućiti sigurnu razmjenu medicinskih podataka i informacija između korisnika i liječnika.
-Obrazloženje|Osigurava sigurnost i privatnost medicinskih podataka tijekom komunikacije između korisnika i liječnika.
-Način provjere|Provjera uspješne sigurne razmjene medicinskih podataka putem aplikacije.
+Zahtjev|Sustav će omogućiti korisniku ispis svih pregleda na kojima je bio.
+Obrazloženje|Korisnik ima uvid u sve preglede na kojima je bio.
+Način provjere|Korisnik se prijavljuje u sustav sa svojim podacima za prijavu i odabire ispis svih pregleda. Sustav će ispisati sve preglede.
 Prioritet[1-5]|1
 Izvor/porijeklo|Korisnik aplikacije
 
-Identifikator|FZ-9
--|-
-Zahtjev|Sustav će omogućiti generiranje detaljnih izvještaja o rezultatima laboratorijskih pretraga za svakog korisnika, uključujući rezultate, komentare liječnika i preporuke za daljnje postupanje.
-Obrazloženje|Pruža korisnicima detaljne informacije o rezultatima laboratorijskih pretraga kako bi im olakšao praćenje zdravstvenog stanja i pridržavanje uputa liječnika.
-Način provjere|Provjera mogućnosti generiranje detaljnih izvještaja o laboratorijskim pretragama za korisnike.
-Prioritet[1-5]|2
-Izvor/porijeklo|Korisnik aplikacije
-
-Identifikator|FZ-10
--|-
-Zahtjev|Sustav će omogućiti prikaz statističkih podataka o korištenju aplikacije, uključujući broj zakazanih konzultacija, prosječno trajanje konzultacija, popularnost usluga i sl.
-Obrazloženje|Pruža korisnicima uvid u statističke podatke o korištenju aplikacije radi praćenja njezine efikasnosti i popularnosti.
-Način provjere|Provjera mogućnosti prikaza statističkih podataka o korištenju aplikacije.
-Prioritet[1-5]|3
-Izvor/porijeklo|Korisnik aplikacije
-
-Identifikator|FZ-11
--|-
-Zahtjev|Sustav će omogućiti prikaz svih dohvaćenih podataka o korisniku na jednoj korisničkoj sučelju, uključujući osobne podatke, medicinske povijesti, rezultate prethodnih konzultacija i laboratorijskih pretraga.
-Obrazloženje|Pruža korisnicima sveobuhvatan pregled svih relevantnih podataka o njihovom zdravstvenom stanju na jednom mjestu radi lakšeg praćenja i upravljanja.
-Način provjere|Provjera prikaza svih dohvaćenih podataka o korisniku na jednoj korisničkoj sučelju.
-Prioritet[1-5]|1
-Izvor/porijeklo|Korisnik aplikacije
 
 ### 3.1. Dinamika realizacije zahtjeva (engl. Apportioning of requirements)
 U inicijalnoj verziji softvera planira se realizacija svih funkcionalnih zahtjeva koji su identificirani u ovom dokumentu.
@@ -179,19 +156,10 @@ U inicijalnoj verziji softvera planira se realizacija svih funkcionalnih zahtjev
 ### 4.1.	 Izgled softvera
 **NFZ-1** - Korisničko sučelje aplikacije treba biti u skladu s modernim dizajnerskim trendovima, koristeći minimalistički i intuitivan dizajn radi olakšanja navigacije i korisničkog iskustva.
 
-### 4.2.	Upotrebljivost softvera
-**NFZ-2** - Sustav treba omogućiti prilagodbu veličine fontova, kontrasta i drugih vizualnih elemenata kako bi se osigurala lakoća korištenja za osobe s poteškoćama vida ili drugim posebnim potrebama.
+### 4.2.	Izvođenje softvera i okruženje
+**NFZ-4** - Softver treba biti kompatibilan s operacijskim sustavima Windows, MacOS i Linux, osiguravajući njegovu izvedbu i funkcionalnost na svim glavnim platformama.
 
-### 4.3.	Performanse softvera
-**NFZ-3** - Softver treba imati minimalno vrijeme odziva od 2 sekunde za sve korisničke interakcije radi osiguranja brzog i učinkovitog korisničkog iskustva.
-
-### 4.4.	Izvođenje softvera i okruženje
-**NFZ-4** - Softver treba biti kompatibilan s operacijskim sustavima Windows, MacOS i Linux, osiguravajući njegovu izvedbu i funkcionalnost na svim glavnim platformama, uključujući i mobilne operacijske sustave poput iOS-a i Androida.
-
-### 4.5.	Sigurnost i privatnost
-**NFZ-5** - Sustav treba implementirati enkripciju podataka prilikom prijenosa i pohrane kako bi se osigurala zaštita privatnosti korisnika te usklađenost s relevantnim sigurnosnim propisima poput GDPR-a.
-
-### 4.6.	Ostalo
+### 4.3.	Ostalo
 Nema identificiranih dodatnih nefunkcionalnih zahtjeva.
 
 ## 5. SKICE ZASLONA
