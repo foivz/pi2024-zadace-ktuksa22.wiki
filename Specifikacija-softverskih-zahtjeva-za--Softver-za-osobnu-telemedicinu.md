@@ -167,8 +167,5 @@ Nema identificiranih dodatnih nefunkcionalnih zahtjeva.
 ### 5.1 Skica zaslona prijave u sustav
 ![Slika prijave](https://github.com/foivz/pi2024-zadace-ktuksa22/blob/8df77bba1db31b8be3044d2c60fc6f6a2b43cf33/Documentation/Prijava.png)
 
-### 5.2 Skica zaslona razgovora između liječnika i pacijenta (chat)
-![Chat](https://github.com/foivz/pi2024-zadace-ktuksa22/blob/8df77bba1db31b8be3044d2c60fc6f6a2b43cf33/Documentation/Chat.png)
-
-### 5.3 Skica zaslona izvještaja vađenja krvi
-![Izvještaj vađenja krvi](https://github.com/foivz/pi2024-zadace-ktuksa22/blob/8df77bba1db31b8be3044d2c60fc6f6a2b43cf33/Documentation/Izvjestaj.png)
+### 5.2 Skica zaslona izvještaja vađenja krvi
+![Izvještaj vađenja krvi](https://github.com/foivz/pi2024-zadace-ktuksa22/blob/ad3110c8d14b8ecabb9c24ae73c879e55191997b/Documentation/Izvjestaj.png)
