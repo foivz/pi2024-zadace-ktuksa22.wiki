@@ -87,7 +87,7 @@ Identifikator|FZ-1
 -|-
 Zahtjev|Sustav će omogućiti korisničku autentikaciju i autorizaciju putem prijave korisnika.
 Obrazloženje|Potrebno je da se korisnik prijavi u sustav kako bi mogao koristiti aplikaciju
-Način provjere|Korisnik mora unijeti svoje podatke kako bi se mogao prijaviti sa korisničkim imenom i lozinkom kako bi sustav autorizirao korisnika.
+Način provjere|Korisnik mora unijeti svoje podatke (korisničko ime i lozinku) kako bi se mogao prijaviti i kako bi sustav autorizirao korisnika.
 Prioritet[1-5]|1
 Izvor/porijeklo|Korisnik aplikacije
 
